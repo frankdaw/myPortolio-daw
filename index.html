@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap | Portafolio Personal</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+        </script>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top main-navbar">
+            <div class="container">
+                <a class="navbar-brand" href="#home">Frank Joel Vega Soliz</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About me</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#portfolio">Portfolio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#services">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="container-fluid bg-light text-center py-5 hero-section">
+            <article class="mb-4">
+                <h1 class="display-4 fw-bold">My Portfolio</h1>
+                <p class="lead text-muted">Web Developer | Java | Bootstrap</p>
+            </article>
+            <article>
+                <img src="./img/IMG_20221012_133602.jpg" class="rounded-circle img-hero" alt="franki">
+            </article>
+        </section>
+
+        <section id="about" class="container-fluid p-5">
+            <div class="row row-cols-2 mt-4">
+                <article class="col">
+                    <h2 class="mb-3">About me</h2>
+                    <p>I am a DAW student with experience in web development and object-oriented programming.</p>
+                </article>
+                <article class="col">
+                    <h5>Java<i class="fa-brands fa-java ms-2 text-muted"></i></h5>
+                    <div class="progress mb-3">
+                        <div class="progress-bar bg-info" style="width: 80%;">80%</div>
+                    </div>
+                    <h5>HTML<i class="fa-brands fa-html5 ms-2 text-muted"></i> / CSS<i
+                            class="fa-brands fa-css3-alt ms-2 text-muted"></i></h5>
+                    <div class="progress">
+                        <div class="progress-bar " style="width: 100%">100%</div>
+                    </div>
+                </article>
+                <article class="col w-100 mt-3">
+                    <h5>JavaScript<i class="fa-brands fa-js ms-2 text-muted"></i></h5>
+                    <div class="progress mb-3">
+                        <div class="progress-bar progress-bar-striped progress-bar-animated bg-warning"
+                            style="width: 75%;">75%</div>
+                    </div>
+                    <h5>PHP<i class="fa-brands fa-php ms-2 text-muted"></i></h5>
+                    <div class="progress">
+                        <div class="progress-bar progress-bar-striped progress-bar-animated bg-danger"
+                            style="width: 60%">60%</div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="portfolio" class="container-fluid bg-light py-4 d-inline-block">
+            <h2 class="text-center my-5"><i class="fa-solid fa-rocket me-3"></i>Portfolio</h2>
+            <div class="snap-section rounded-4 bg-casual">
+                <div class="row g-4 m-0 pt-4">
+                    <article class="col">
+                        <div class="card project-card text-center">
+                            <i class="fa-solid fa-id-card-clip project-icon" alt="project"></i>
+                            <div class="card-body">
+                                <h5 class="card-title">Project 1</h5>
+                                <img src="./img/conceptos-de-diseno-web-con-el-fondo-borroso.jpg" class="card-img"
+                                    alt="project1">
+                                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum
+                                    similique libero impedit quae</p>
+                                <a href="#" class="btn btn-primary">See more</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="col">
+                        <div class="card project-card text-center">
+                            <i class="fa-solid fa-id-card-clip project-icon" alt="project"></i>
+                            <div class="card-body">
+                                <h5 class="card-title">Project 2</h5>
+                                <img src="./img/concepto-de-diseno-web-con-dibujos.jpg" class="card-img" alt="project2">
+                                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum
+                                    similique libero impedit quae</p>
+                                <a href="#" class="btn btn-primary">See more</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="col">
+                        <div class="card project-card text-center">
+                            <i class="fa-solid fa-id-card-clip project-icon" alt="project"></i>
+                            <div class="card-body">
+                                <h5 class="card-title">Project 3</h5>
+                                <img src="./img/desarrollo-de-sitios-web.jpg" class="card-img" alt="project3">
+                                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum
+                                    similique libero impedit quae</p>
+                                <a href="#" class="btn btn-primary">See more</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <div class="row g-4 m-0 pt-1">
+                    <article class="col">
+                        <div class="card project-card text-center">
+                            <i class="fa-solid fa-id-card-clip project-icon" alt="project"></i>
+                            <div class="card-body">
+                                <h5 class="card-title">Project 4</h5>
+                                <img src="./img/concepto-de-diseno-web-con-dibujos.jpg" class="card-img" alt="project4">
+                                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum
+                                    similique libero impedit quae</p>
+                                <a href="#" class="btn btn-primary">See more</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="col">
+                        <div class="card project-card text-center">
+                            <i class="fa-solid fa-id-card-clip project-icon" alt="project"></i>
+                            <div class="card-body">
+                                <h5 class="card-title">Project 5</h5>
+                                <img src="./img/desarrollo-de-sitios-web.jpg" class="card-img" alt="project5">
+                                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum
+                                    similique libero impedit quae</p>
+                                <a href="#" class="btn btn-primary">See more</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="col">
+                        <div class="card project-card text-center">
+                            <i class="fa-solid fa-id-card-clip project-icon" alt="project"></i>
+                            <div class="card-body">
+                                <h5 class="card-title">Project 6</h5>
+                                <img src="./img/conceptos-de-diseno-web-con-el-fondo-borroso.jpg" class="card-img"
+                                    alt="project6">
+                                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum
+                                    similique libero impedit quae</p>
+                                <a href="#" class="btn btn-primary">See more</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <div class="row g-4 m-0 pt-2 pb-4">
+                    <article class="col">
+                        <div class="card project-card text-center">
+                            <i class="fa-solid fa-id-card-clip project-icon" alt="project"></i>
+                            <div class="card-body">
+                                <h5 class="card-title">Project 7</h5>
+                                <img src="./img/desarrollo-de-sitios-web.jpg" class="card-img" alt="project7">
+                                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum
+                                    similique libero impedit quae</p>
+                                <a href="#" class="btn btn-primary">See more</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="col">
+                        <div class="card project-card text-center">
+                            <i class="fa-solid fa-id-card-clip project-icon" alt="project"></i>
+                            <div class="card-body">
+                                <h5 class="card-title">Project 8</h5>
+                                <img src="./img/desarrollo-de-sitios-web.jpg" class="card-img" alt="project8">
+                                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum
+                                    similique libero impedit quae</p>
+                                <a href="#" class="btn btn-primary">See more</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="py-5 services-section">
+            <div class="container mt-4">
+                <h2 class="text-center mb-5">Services</h2>
+                <div class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <article class="carousel-item active text-center service-item">
+                            <i class="fa-solid fa-code fa-3x text-muted"></i>
+                            <h5 class="mt-3">Web Development</h5>
+                            <p>Responsive website creation</p>
+                        </article>
+                        <article class="carousel-item text-center service-item">
+                            <i class="fa-solid fa-database fa-3x text-muted"></i>
+                            <h5 class="mt-3">Databases</h5>
+                            <p>SQL design and queries</p>
+                        </article>
+                        <article class="carousel-item text-center service-item">
+                            <i class="fa-brands fa-docker fa-3x text-muted"></i>
+                            <h5 class="mt-3">Docker</h5>
+                            <p>Containers for deployment</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="container-fluid py-4 bg-light contact-section">
+            <article>
+                <h2 class="text-center my-5"><i class="fa-solid fa-paper-plane me-3"></i>Contact</h2>
+                <div class="d-flex justify-content-center">
+                    <form class="was-validated bg-body p-5 rounded-start-4">
+                        <fieldset>
+                            <h4>Send us a message</h4>
+                            <p class="form-text">Please fill in the form below to get in touch with us</p>
+                        </fieldset>
+                        <div class="d-flex">
+                            <div class="mb-3 me-3">
+                                <label for="firstName" class="form-label">First Name<i class="text-muted">*</i></label>
+                                <input type="text" class="form-control" id="firstName" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="lastName" class="form-label">Last Name<i class="text-muted">*</i></label>
+                                <input type="text" class="form-control" id="lastName" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email address<i class="text-muted">*</i></label>
+                            <input type="email" class="form-control" id="email" aria-describedby="emailHelp" required>
+                            <div id="emailHelp" class="form-text">We'll never share your email with anyone else
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message<i class="text-muted">*</i></label>
+                            <textarea name="message" id="message" class="form-control" required></textarea>
+                        </div>
+                        <div class="mb-2 form-check form-switch">
+                            <input type="checkbox" class="form-check-input" role="switch" id="check1" name="check1"
+                                checked>
+                            <label class="form-check-label text-dark btn-success" for="check1">I agree to receive
+                                information about products and offers from this portfolio (optional)</label>
+                        </div>
+                        <div class="mb-3 form-check form-switch">
+                            <input type="checkbox" class="form-check-input" role="switch" id="check2" name="check2"
+                                required>
+                            <label class="form-check-label text-dark btn-success" for="check2">I've read and agree
+                                with <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>.<i
+                                    class="text-muted">*</i></label>
+                        </div>
+                        <input type="submit" id="btn-success" class="btn btn-success w-100" value="Submit">
+                    </form>
+                    <div class="text-light p-5 rounded-end-4 bg-casual">
+                        <div class="mb-5">
+                            <h4>Contact Information</h4>
+                            <p>Interested in my portfolio?</p>
+                        </div>
+                        <div class="d-flex">
+                            <p><i class="fa-solid fa-location-dot text-light me-1"></i>C/Valladolid, 41, 05005 Ávila
+                            </p>
+                        </div>
+                        <div class="d-flex">
+                            <p><i class="fa-solid fa-phone text-light me-1"></i>+34 655 555 555</p>
+                        </div>
+                        <div class="d-flex">
+                            <p><i class="fa-solid fa-envelope text-light me-1"></i>frankj.vegsol@educa.jcyl.es</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+    </main>
+
+    <footer class="bg-dark text-light text-center py-4">
+        <p>&copy; 2025 - Frank Joel Vega Soliz</p>
+        <a href="https://es.linkedin.com/" class="text-light"><i class="fab fa-github"></i></a>
+        <a href="https://github.com/" class="text-light"><i class="fab fa-linkedin"></i></a>
+    </footer>
+
+</body>
+
+</html>
